@@ -1,5 +1,7 @@
 # Easier Paper
 
+当前 Skill 版本 **v1.0.0**（首次编号基线）。
+
 A Codex skill for readers who need a reliable, beginner-friendly path through research papers. It provides a Learning mode for understanding-first reading and a Deep mode for rigorous method and evidence tracing.
 
 ## Capabilities
