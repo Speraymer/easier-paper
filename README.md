@@ -1,6 +1,6 @@
 # Easier Paper
 
-当前 Skill 版本 **v1.0.0**（首次编号基线）。
+当前 Skill 版本 **v2.3.0**。以首次公开的 paper-learning-companion 为 1.0.0 基线。调用名更换并引入双模式后，陆续增加概念导航、完整阅读覆盖和 Three.js 交互演示。导航排版和局部问题的阅读范围另有修正。版本根据已实现的改动回算。
 
 A Codex skill for readers who need a reliable, beginner-friendly path through research papers. It provides a Learning mode for understanding-first reading and a Deep mode for rigorous method and evidence tracing.
 

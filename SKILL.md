@@ -2,7 +2,7 @@
 name: easier-paper
 description: Guide beginners through progressively complete research-paper readings in clear Chinese, from the main story to methods, details, evidence, and limits. Use for paper-reading conversations; not for citation formatting or translation-only requests.
 metadata:
-  version: "1.0.0"
+  version: "2.3.0"
 ---
 
 # Easier Paper
